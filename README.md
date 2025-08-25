@@ -18,9 +18,9 @@ npm run dev
 1. Create a new **GitHub** repo and push this project.
 2. In **Vercel → New Project**, import your repo.
 3. Add environment variables:
-   - `MONGODB_URI` → your connection string
-   - `MONGODB_DB` → e.g. `foura_ethio_db`
-   - (optional) `MONGODB_COLLECTION` → default `items`
+  MONGODB_URI=mongodb+srv://3Habte69:Habte3900@cluster0.olwdslj.mongodb.net/foura_ethio_db?retryWrites=true&w=majority&appName=Cluster0
+MONGODB_DB=foura_ethio_db
+MONGODB_COLLECTION=items
 4. Click **Deploy**. That's it ✅
 
 > No framework config needed—Vercel auto-detects Next.js.
